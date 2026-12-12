@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Shaurya 👋
 
-<!--
-**ShauryaMalik19/ShauryaMalik19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year B.Tech Computer Science student at **VIT Bhopal University**.
 
-Here are some ideas to get you started:
+- 💻 I code in **Python** and **C++**
+- 🌱 Right now I'm learning by building small, practical tools
+- 🧩 Outside of code: logic puzzles, Marvel Comics and gaming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+| Project | What it is | Built with |
+|---------|------------|------------|
+| [Health Awareness Campaign Registration](https://github.com/ShauryaMalik19/Registration-management-and-Health-awareness-system) | Command-line app that lets students register and sign up for campus health campaigns (course project) | Python |
+
+More coming soon.
+
+### Reach me
+
+[LinkedIn](https://www.linkedin.com/in/shaurya-malik-469566428/)
